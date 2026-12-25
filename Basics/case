@@ -1,0 +1,32 @@
+#include <iostream>
+int main()
+{
+int num1;
+int num2;
+char op;
+std::cout<<"******************CALCULATOR******************"<<"\n";
+std::cout<<"enter num1";
+std::cin>>num1;
+std::cout<<"enter num2";
+std::cin>>num2;
+std::cout<<"enter the opertion-[*,/,-,+]";
+std::cin>>op;
+switch(op){
+    case '*':
+    std::cout<<num1*num2;
+    break;
+    case '/':
+    std::cout<<num1/num2;
+    break;
+    case '+':
+    std::cout<<num1+num2;
+    break;
+    case '-':
+    std::cout<<num1-num2;
+    break;
+    default:
+    std::cout<<"enter a valid character!";
+}
+std::cout<<'\n'<<"**********************************************";
+
+}
