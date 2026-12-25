@@ -6,12 +6,12 @@ I'm using this repository to track my progress, improve my programming skills, a
 
 Topics Covered
 
-Python Basics
-Conditionals
-Loops
-String Manipulation
-Lists and Tuples
-Dictionaries and Sets
-Functions
-Object-Oriented Programming
-File Handling
+Python Basics|
+Conditionals|
+Loops|
+String Manipulation|
+Lists and Tuples|
+Dictionaries and Sets|
+Functions|
+Object-Oriented Programming|
+File Handling|
